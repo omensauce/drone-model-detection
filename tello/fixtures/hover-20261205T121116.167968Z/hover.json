@@ -1,0 +1,16 @@
+{
+  "liftoff_verified": true,
+  "hover_start": {
+    "utc": "2026-12-05T12:11:23.882789+00:00",
+    "monotonic_ns": 14709762904787
+  },
+  "hover_end": {
+    "utc": "2026-12-05T12:11:38.883122+00:00",
+    "monotonic_ns": 14724763264551
+  },
+  "hover_seconds": 15.000359764,
+  "battery_at_takeoff_percent": 63,
+  "landing_acknowledged": false,
+  "flight_error": null,
+  "landing_error": "Command 'land' was unsuccessful for 2 tries. Latest response:\t'error'"
+}

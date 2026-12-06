@@ -1,0 +1,2 @@
+{"utc": "2026-12-05T12:11:21.924573+00:00", "monotonic_ns": 14707804709346, "started": {"utc": "2026-12-05T12:11:19.607636+00:00", "monotonic_ns": 14705487739868}, "request": {"action": "takeoff"}, "outcome": "acknowledged", "flight_state": "airborne"}
+{"utc": "2026-12-05T12:11:38.983748+00:00", "monotonic_ns": 14724863897772, "started": {"utc": "2026-12-05T12:11:38.883226+00:00", "monotonic_ns": 14724763339584}, "request": {"action": "land"}, "outcome": "failed", "error": "Command 'land' was unsuccessful for 2 tries. Latest response:\t'error'"}

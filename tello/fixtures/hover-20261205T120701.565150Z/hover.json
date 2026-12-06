@@ -1,0 +1,13 @@
+{
+  "hover_start": {
+    "utc": "2026-12-05T12:07:07.542145+00:00",
+    "monotonic_ns": 14453422260256
+  },
+  "hover_end": {
+    "utc": "2026-12-05T12:07:22.542604+00:00",
+    "monotonic_ns": 14468422724581
+  },
+  "hover_seconds": 15.000464325,
+  "battery_at_takeoff_percent": 70,
+  "landing_acknowledged": false
+}
